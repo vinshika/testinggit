@@ -1,2 +1,5 @@
 Checking the Git status from the command line.
 Once the testing is done, will close the terminal
+Hello Everyone
+Welcome to Git Testing Page
+Tesitng is completed successfully.
