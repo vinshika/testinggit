@@ -1,0 +1,2 @@
+Checking the Git status from the command line.
+Once the testing is done, will close the terminal
